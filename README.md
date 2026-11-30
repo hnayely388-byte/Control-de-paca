@@ -1,2 +1,2 @@
 # Control-de-paca
-Aplicación para controlar ventas, inventario y ganancias 
+Aplicación para controlar ventas, inventario y ganancias
